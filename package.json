@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
-    "build:ext": "tsc && vite build --config vite.config.extension.ts",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },
